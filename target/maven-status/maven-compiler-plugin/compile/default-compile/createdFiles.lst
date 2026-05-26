@@ -1,0 +1,12 @@
+com\day6\exceptions\InvalidSeverityException.class
+com\day6\dao\BugDAO.class
+com\day6\main\Main.class
+com\day6\models\User.class
+com\day6\models\Bug$Severity.class
+com\day6\models\Task.class
+com\day6\util\DBUtil.class
+com\day6\exceptions\EmptyTitleException.class
+com\day6\services\IssueService.class
+com\day6\models\Issue.class
+com\day6\models\Bug.class
+com\day6\App.class
